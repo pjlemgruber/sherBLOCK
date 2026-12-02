@@ -94,7 +94,7 @@ To assemble the sherBLOCK, first check the Bill Of Materials (BOM) of the corres
 
 </details>
 
-Once you have acquired the necessary materials and tools for your sherBLOCK model, you can follow our [assembly guide](<sherBLOCK assembly guide.pdf>) for a step-by-step manual on how to assemble your own sherBLOCK. The guide has pictures of all the components, as well as images to complement most instructions.
+Once you have acquired the necessary materials and tools for your sherBLOCK model, you can follow our [assembly guide](<sherBLOCK assembly guide.pdf>) for a step-by-step manual on how to assemble your own sherBLOCK. The guide has pictures of all the components, as well as images to complement most instructions. Keep in mind that the current guide is for the regular sherBLOCK model, as a guide for the sherBLOCK+ is still under development. 
 
 We welcome you to make modifications to the sherBLOCK and share them here so others can access them. 
 
