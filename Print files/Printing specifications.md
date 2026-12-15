@@ -23,4 +23,4 @@ Suggested adjustments to the default slicer print settings for ASA:
 * Outer brim: 6mm
 * All vent settings: off / vent speed 0% (exept for overhang cooling [on] with default settings)
 
-We would like to thank Anton Mukhin for his JINKAI 508 connector design made publicly available at grabcad.com (https://grabcad.com/library/jff-jinkai-508-connector-set-parametric-ht-508-ht-508r-jff508-1/details?folder_id=14226921). We have slightly adapted his design to match the other connector part used in the sherBLOCK assembly, and fused it to the enclosure lid to secure the MOSFET.
+We would like to thank Anton Mukhin for his JINKAI 508 connector design made publicly available at grabcad.com (https://grabcad.com/library/jff-jinkai-508-connector-set-parametric-ht-508-ht-508r-jff508-1/details?folder_id=14226921). We have slightly adapted his design to match the other connector part used in the sherBLOCK assembly, and fused it to the enclosure lid to secure a MOSFET and its connections.
