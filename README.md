@@ -6,7 +6,7 @@
 
 ### Updates and developer notes:
 * An assembly guide for the sherBLOCK+ is still under development. We expect to upload a first draft around January 2027.
-* We are still adjusting the code for the sherBLOCK overheating protection. As of now, it may accidently trigger due to a temperature drop when several cold sample tubes are added at once. Once all samples are in place, we advise to check that the set temperature has been reached before you leave the device unattended. If you notice an accidental trigger of the overheat protection feature, simply restart the device and check that the set temperature is reached.
+* We are still adjusting the code for the sherBLOCK overheating protection. As of now, it may accidentally trigger due to a temperature drop when several cold sample tubes are added at once. Once all samples are in place, we advise checking that the set temperature has been reached before you leave the device unattended. If you notice an accidental trigger of the overheat protection feature, simply restart the device and check that the set temperature is reached.
 * Currently, there are two files for the sherBLOCK+ code. One code runs at one fixed set temperature, while the other randomly alternates between three temperature settings with every reset. We are working on adding external buttons for temperature regulation, which will remove the need to open the sherBLOCK to re-program temperature settings.
 
 ## Project description
